@@ -1,0 +1,82 @@
+serial:
+  port: COM3
+  baudrate: 115200
+
+mqtt:
+  host: mqtt.petlibro.com
+  port: 1883
+  username: ""
+  password: ""
+  client_id: ""
+  keepalive: 60
+  clean_session: true
+
+test_device:
+  ble_address: "00:11:22:33:44:55"
+  wifi_ssid: ""
+  wifi_password: ""
+
+protocols:
+  wifi:
+    interface: wlan0
+    connect_timeout: 30
+    connect_retries: 2
+    connect_retry_interval_sec: 2.0
+    max_connect_elapsed_sec: 15
+    ping_host: "api.petlibro.com"
+    ping_count: 10
+    ping_retries: 2
+    max_ping_loss_percent: 10
+    max_ping_avg_rtt_ms: 200
+  ble:
+    connect_timeout_sec: 10.0
+    connect_retries: 2
+    connect_retry_interval_sec: 1.0
+    throughput_data_size: 100
+    throughput_count: 50
+    min_throughput_success_rate: 95
+
+# 设备画像：切换不同设备/产品线时，优先只改这里。
+device_profile:
+  mqtt:
+    pub_sub_topic: "device/test/status"
+    pub_sub_payload: '{"status":"online"}'
+    stress_topic: "device/test/telemetry"
+    stress_count: 100
+    stress_interval_sec: 0.01
+  ble:
+    throughput_uuid: "00002a00-0000-1000-8000-00805f9b34fb"
+  sensor:
+    temperature_sensor_id: 1
+    weight_sensor_id: 2
+    water_level_sensor_id: 3
+    temperature_min: -10.0
+    temperature_max: 50.0
+    temperature_samples: 50
+    weight_reference: 100.0
+    weight_tolerance: 0.02
+    response_sensor_id: 1
+    response_max_ms: 100
+    response_samples: 20
+    stability_sensor_id: 1
+    stability_duration_seconds: 10
+    stability_max_fluctuation: 5.0
+  motor:
+    primary_motor_id: 1
+    speed_control_target: 1000
+    speed_control_tolerance: 5
+    speed_range_values: [0, 500, 1000, 2000, 3000]
+    speed_range_tolerance: 10
+    stop_test_speed: 1000
+    run_duration_speed: 1000
+    run_duration_seconds: 30
+    full_cycle_speed: 1500
+    full_cycle_duration_seconds: 3
+  integration:
+    feeding_sensor_id: 2
+    water_level_sensor_id: 3
+    feeding_motor_id: 1
+    feeding_motor_speed: 1000
+    feeding_run_seconds: 5
+    feeding_dispense_min_g: 5.0
+    feeding_dispense_max_g: 10.0

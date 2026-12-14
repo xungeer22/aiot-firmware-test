@@ -1,0 +1,56 @@
+# 设备切换模板：只写需要覆盖的字段即可。
+# 用法：
+#   pytest --aiot-config-file config/device_profile_template.yaml
+#   或在 Jenkins 环境变量设置 AIOT_CONFIG_FILE=config/device_profile_template.yaml
+
+serial:
+  port: COM5
+
+mqtt:
+  host: mqtt.example.internal
+  port: 1883
+  client_id: "af204-test-client"
+  keepalive: 60
+
+test_device:
+  ble_address: "50:31:23:B1:25:01"
+  wifi_ssid: "your-ssid"
+  wifi_password: "your-password"
+
+protocols:
+  wifi:
+    interface: wlan0
+    ping_host: "example.com"
+  ble:
+    connect_timeout_sec: 12.0
+    connect_retries: 3
+
+device_profile:
+  mqtt:
+    pub_sub_topic: "device/af204/status"
+    pub_sub_payload: '{"status":"online","model":"AF204"}'
+    stress_topic: "device/af204/telemetry"
+    stress_count: 200
+    stress_interval_sec: 0.02
+  ble:
+    throughput_uuid: "00002a00-0000-1000-8000-00805f9b34fb"
+  sensor:
+    temperature_sensor_id: 1
+    weight_sensor_id: 4
+    water_level_sensor_id: 6
+    temperature_min: -5.0
+    temperature_max: 60.0
+    weight_reference: 120.0
+    weight_tolerance: 0.03
+  motor:
+    primary_motor_id: 2
+    speed_control_target: 1200
+    speed_range_values: [0, 600, 1200, 2400]
+    full_cycle_speed: 1800
+  integration:
+    feeding_sensor_id: 4
+    feeding_motor_id: 2
+    feeding_motor_speed: 1200
+    feeding_run_seconds: 4
+    feeding_dispense_min_g: 4.0
+    feeding_dispense_max_g: 12.0
