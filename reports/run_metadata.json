@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-04-07T09:49:45.724819+00:00",
+  "host": {
+    "hostname": "LAPTOP-M1VGO7DQ",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.2"
+  },
+  "ci": {
+    "job_name": "",
+    "build_number": "",
+    "build_url": "",
+    "branch_name": "",
+    "git_commit": ""
+  },
+  "dut": {
+    "firmware_version": "",
+    "device_sn": "",
+    "device_model": ""
+  },
+  "config_snapshot": {
+    "serial": {
+      "port": "COM3",
+      "baudrate": 115200
+    },
+    "mqtt": {
+      "host": "mqtt.petlibro.com",
+      "port": 1883,
+      "username": "",
+      "password": ""
+    },
+    "test_device": {
+      "ble_address": "00:11:22:33:44:55",
+      "wifi_ssid": "",
+      "wifi_password": ""
+    }
+  }
+}
