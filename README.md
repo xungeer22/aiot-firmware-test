@@ -67,7 +67,7 @@ serial:
   baudrate: 115200
 
 mqtt:
-  host: mqtt.petlibro.com
+  host: mqtt.xxxx.com
   port: 1883
   username: ""
   password: ""
@@ -265,7 +265,7 @@ from protocols.mqtt_tester import MQTTTester, MQTTConfig
 
 async def test_mqtt():
     config = MQTTConfig(
-        host='mqtt.petlibro.com',
+        host='mqtt.xxxx.com',
         port=1883
     )
     tester = MQTTTester(config)
