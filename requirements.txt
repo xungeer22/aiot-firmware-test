@@ -1,0 +1,32 @@
+# 测试框架
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.11.0
+pytest-html>=3.2.0
+pytest-xdist>=3.3.0
+allure-pytest>=2.13.0
+
+# 串口通信
+pyserial>=3.5
+pyserial-asyncio>=0.6
+
+# 网络协议
+paho-mqtt>=1.6.1
+aiomqtt>=1.2.0
+requests>=2.31.0
+httpx>=0.24.0
+websockets>=11.0
+
+# 蓝牙
+bleak>=0.21.0
+
+# 数据处理
+pyyaml>=6.0
+dataclasses-json>=0.5.14
+
+# 日志与报告
+colorlog>=6.7.0
+
+# 工具
+click>=8.1.0
+rich>=13.5.0
