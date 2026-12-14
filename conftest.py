@@ -54,7 +54,7 @@ DEFAULT_CONFIG = {
             'connect_retries': 2,
             'connect_retry_interval_sec': 2.0,
             'max_connect_elapsed_sec': 15,
-            'ping_host': 'api.petlibro.com',
+            'ping_host': 'api.xxxx.com',
             'ping_count': 10,
             'ping_retries': 2,
             'max_ping_loss_percent': 10,
