@@ -3,7 +3,7 @@ serial:
   baudrate: 115200
 
 mqtt:
-  host: mqtt.petlibro.com
+  host: mqtt.xxxx.com
   port: 1883
   username: ""
   password: ""
@@ -23,7 +23,7 @@ protocols:
     connect_retries: 2
     connect_retry_interval_sec: 2.0
     max_connect_elapsed_sec: 15
-    ping_host: "api.petlibro.com"
+    ping_host: "api.xxxx.com"
     ping_count: 10
     ping_retries: 2
     max_ping_loss_percent: 10
